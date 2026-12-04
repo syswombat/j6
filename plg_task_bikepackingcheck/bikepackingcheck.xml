@@ -32,4 +32,12 @@
             </fieldset>
         </fields>
     </config>
+
+<updateservers>
+    <server type="extension"
+            priority="1"
+            name="Bikepacking Check">
+        https://raw.githubusercontent.com/syswombat/j6/main/updates/bikepackingcheck.xml
+    </server>
+</updateservers>    
 </extension>
