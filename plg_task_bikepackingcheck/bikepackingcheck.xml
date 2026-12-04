@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="task" method="upgrade">
+    <name>PLG_TASK_BIKEPACKINGCHECK</name>
+    <author>Kocher Reisen</author>
+    <version>0.2.3</version>
+    <description>PLG_TASK_BIKEPACKINGCHECK_DESC</description>
+
+    <namespace path="src">KocherReisen\Plugin\Task\Bikepackingcheck</namespace>
+
+    <files>
+        <folder plugin="bikepackingcheck">services</folder>
+        <folder>src</folder>
+    </files>
+
+    <languages>
+        <language tag="de-DE">language/de-DE/plg_task_bikepackingcheck.ini</language>
+        <language tag="de-DE">language/de-DE/plg_task_bikepackingcheck.sys.ini</language>
+    </languages>
+
+    <config>
+        <fields name="params">
+            <fieldset name="basic" label="RSS-Quellen">
+                <field
+                    name="sources_json"
+                    type="textarea"
+                    label="Quellen als JSON"
+                    description="Leer lassen für BIKEPACKING.com → Kategorie 54. Weitere Quellen benötigen name, url, category und catid."
+                    rows="12"
+                    cols="70"
+                    filter="raw"
+                />
+            </fieldset>
+        </fields>
+    </config>
+</extension>
